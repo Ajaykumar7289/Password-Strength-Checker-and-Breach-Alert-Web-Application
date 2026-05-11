@@ -197,5 +197,5 @@ This tool is built for educational and personal use. The breach check uses the p
 
 ## 👨‍💻 Author
 
-**Santhosh Reddy**  
-GitHub: [santhoshreddy28](https://github.com/santhoshreddy28)
+**SRupani Ajay Kumar**  
+GitHub: [AjayKumar](https://github.com/Ajaykumar7289)
